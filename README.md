@@ -5,7 +5,3 @@
 # The 5 A.M. Alarm Clock Text-Off
 
 It's 5 AM, I read your calendar and decided you need a head start on guilt.
-
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
-
-75 characters · sha256 `58e8780271731c62a8931d5162a3eb10dc34b63a823c873884a8a91d514d221c`
